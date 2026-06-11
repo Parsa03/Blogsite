@@ -20,7 +20,7 @@ A full-featured blog web application built with **Django**, designed with a clea
 
 ### 📌 Post List Page
 
-![Post List](media/post.png)
+![Post List](post.png)
 
 The main feed where all blog posts are displayed in a structured layout.
 
@@ -28,7 +28,7 @@ The main feed where all blog posts are displayed in a structured layout.
 
 ### 🔐 Login Page
 
-![Login](media/login.png)
+![Login](login.png)
 
 Secure authentication page for returning users.
 
@@ -36,7 +36,7 @@ Secure authentication page for returning users.
 
 ### 🆕 Register Page
 
-![Register](media/user-register.png)
+![Register](user-register.png)
 
 Simple and user-friendly registration interface.
 
@@ -44,7 +44,7 @@ Simple and user-friendly registration interface.
 
 ### ✍️ Create New Post
 
-![New Post](media/new-post.png)
+![New Post](new-post.png)
 
 Interface for creating and publishing blog posts with media support.
 
