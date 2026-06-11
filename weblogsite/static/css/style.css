@@ -1,0 +1,215 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background-color: whitesmoke;
+    color: #111;
+    font-size: 1rem;
+    line-height: 1.6;
+    font-family: system-ui, Arial, sans-serif;
+}
+
+/* NAV */
+nav {
+    padding: 1rem 2rem;
+    background-color: #4a93f1;
+    color: white;
+    font-size: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* MAIN CENTERING FIX */
+main {
+    padding: 1.5rem;
+    min-height: calc(100vh - 80px);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+
+/* SECTION */
+section {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    align-items: center;
+}
+
+/* HEADINGS */
+h1 {
+    font-size: 2.4rem;
+    text-align: center;
+    line-height: 1.2;
+    color: #111;
+    margin-bottom: 1rem;
+}
+
+h2 {
+    font-size: 2rem;
+    text-align: center;
+    line-height: 1.2;
+    color: #111;
+}
+/* TEXT */
+p {
+    font-size: 1rem;
+    text-align: center;
+    max-width: 60ch;
+}
+
+/* LINKS */
+a {
+    text-decoration: none;
+    color: #414141;
+}
+
+a:hover {
+    opacity: 0.85;
+}
+
+/* BANNER */
+.banner {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    border-radius: 8px;
+}
+
+/* FORM - FUTURISTIC GLASS PANEL */
+.form-with-validation {
+    max-width: 600px;
+    width: 100%;
+    font-size: 1rem;
+    padding: 2rem;
+
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 16px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+
+    margin: auto;
+}
+
+/* FORM GROUPS */
+.form-with-validation div {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+/* LABELS */
+.form-with-validation label {
+    font-size: 0.9rem;
+    color: #333;
+    letter-spacing: 0.5px;
+}
+
+/* INPUTS */
+.form-with-validation input {
+    padding: 0.75rem 0.9rem;
+    width: 100%;
+    max-width: 100%;
+
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+
+    background: rgba(255, 255, 255, 0.8);
+
+    font-size: 1rem;
+    outline: none;
+
+    transition: all 0.25s ease;
+}
+
+/* INPUT FOCUS GLOW */
+.form-with-validation input:focus {
+    border-color: #4a93f1;
+    box-shadow:
+        0 0 0 3px rgba(74, 147, 241, 0.2),
+        0 0 15px rgba(74, 147, 241, 0.25);
+
+    background: white;
+    transform: translateY(-1px);
+}
+
+/* SUBMIT BUTTON */
+.form-submit {
+    padding: 0.75rem 1.2rem;
+    border-radius: 12px;
+    width: fit-content;
+
+    color: white;
+    background: linear-gradient(135deg, #4a93f1, #6ee7b7);
+
+    border: none;
+    cursor: pointer;
+
+    font-weight: 600;
+    letter-spacing: 0.5px;
+
+    box-shadow: 0 8px 20px rgba(74, 147, 241, 0.25);
+
+    transition: all 0.25s ease;
+}
+
+.form-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px rgba(74, 147, 241, 0.35);
+}
+
+.form-submit:active {
+    transform: translateY(0px) scale(0.98);
+}
+
+/* HELP TEXT */
+.helptext {
+    font-size: 0.85rem;
+    margin-left: 0.25rem;
+    color: rgba(0, 0, 0, 0.55);
+    font-style: italic;
+}
+
+.helptext ul {
+    list-style-type: none;
+}
+
+/* ERRORS */
+.errorlist {
+    color: #ff3b3b;
+    margin-left: 0.5rem;
+    font-size: 0.85rem;
+}
+
+/* LOGOUT */
+.logout {
+    display: inline-block;
+}
+
+.logout-button {
+    font-size: 2rem;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0.25rem;
+}
+
+.logout-button:hover {
+    opacity: 0.75;
+}
