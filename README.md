@@ -1,6 +1,6 @@
 # 📝 WeblogSite — Django Blog Platform
 
-A full-featured blog web application built with **Django**, designed with a clean multi-app architecture. It includes user authentication, post creation, and a structured blogging system with media support.
+A simple blog web application built with **Django**, designed with a clean multi-app architecture. It includes user authentication, post creation, and a structured blogging system with media support.
 
 ---
 
@@ -11,7 +11,6 @@ A full-featured blog web application built with **Django**, designed with a clea
 * 🖼️ Media upload support for post images
 * 📃 Clean post listing interface
 * 🔐 Secure login system
-* 🎨 Custom UI with HTML, CSS, and JavaScript
 * 🧩 Modular Django apps (`posts`, `users`)
 
 ---
